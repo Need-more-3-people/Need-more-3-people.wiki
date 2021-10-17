@@ -59,4 +59,4 @@ In this essay, the author designed a VR game for people working in the office. T
 Under the influence of the huge market of commercial games, VR games not only save office space but also solve the problems of employees' work, body, and mind. For UQ library students, the game will make noise, which will affect the study of other students, which is certainly not desirable. But the game is really an exceptionally clever idea. It can not only bring happiness to users but also bring huge profits to manufacturers. But considering the library environment, games may not be suitable, but a VR fitness system can be designed. After the user brings the equipment, the fitness video will be played on the screen. People can put the chair under the table, then stand behind the chair and follow the video for immersive exercise. And they can be given fitness rewards every day.
 
 
-## 2. Additional Background Research
+# 2. Additional Background Research
