@@ -1,5 +1,5 @@
 ## 1. Initial Background Research
-## * WEISEN LI's Literature Reiview
+## WEISEN LI's Literature Review
 ### Article 1
 
 How prolonged sitting influences students' health - University of Twente Student Theses. 2021. Essay.utwente.nl. 
