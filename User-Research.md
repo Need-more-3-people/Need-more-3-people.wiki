@@ -88,6 +88,39 @@ This question mainly wants to understand people's use of mobile devices. 85.71% 
 
 ## 2. Observation and results
 
+We observed three students studying on the third floor of UQ Central Library.
+
+### Observation 1:
+
+![Observation 1](https://github.com/Need-more-3-people/Need-more-3-people/blob/main/Image%20for%20Testing%20and%20prototype/O1.png)
+
+Location: Central Library Level 3.          Time: 09/01/2021 1:18PM-3:24pm.
+
+Description:
+
+We observed this classmate for two hours. He came to the library alone, and he seemed to be watching the recording of the lecture. He was very focused when studying and never left his seat, but he sometimes dragged his chin with his hand and looked a little tired.
+
+### Observation 2:
+
+![Observation 2](https://github.com/Need-more-3-people/Need-more-3-people/blob/main/Image%20for%20Testing%20and%20prototype/O2.png)
+
+Location: Central Library Level 2.          Time: 09/01/2021 1:00 PM.
+
+Description:
+
+This classmate studied here for three hours. She seemed to be completing the assessment and was very focused. At 2:15, she left her seat for about 5 minutes to pick up the water. After that, she kept studying until she left. During the study period, she used one hand to support her cheek and leaned on a chair, which seemed a little uncomfortable.
+
+### Observation 3:
+
+![Observation 3](https://github.com/Need-more-3-people/Need-more-3-people/blob/main/Image%20for%20Testing%20and%20prototype/O3.png)
+
+Location: Central Library Level 3.          Time：09/02/2021 6:00 PM
+
+Description:
+
+When we started to observe, this classmate had already started studying here, and we did not leave until 10:00 PM for 4 hours of observation for him, but he may have studied for more than 4 hours. He was very focused from 6:00-7:00, but he used his mobile phone to browse from 7:00-7:45. Then he stood up and walked to the vending machine, bought a bottle of drink, and stopped by the window for a while. This process took about 10 minutes. 
+
+After returning to his seat, he used the computer for document editing, which seemed very focused. After 9:15, he sat in the seat and started to sleep; as in the picture, he should be exhausted by this time. He woke up at about 10:00, packed his bags and left his seat.
 
 ## 3. User Scenarios
 
