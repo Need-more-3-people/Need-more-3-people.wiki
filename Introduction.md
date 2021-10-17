@@ -21,10 +21,11 @@
   6. [Evaluation 3](https://github.com/Need-more-3-people/Need-more-3-people/wiki/Prototype-Change#6-evaluation-3)
 
 ## > Meeting and Stand-up
-  1. Meeting records
-  2. Stand-ups
+  1. [Meeting records](https://github.com/Need-more-3-people/Need-more-3-people/wiki/Meeting-and-Stand-up#meeting-records)
+  2. [Stand-ups](https://github.com/Need-more-3-people/Need-more-3-people/wiki/Meeting-and-Stand-up#stand-ups)
 
 ## > Team Chart
+  1. [Team Chart](https://github.com/Need-more-3-people/Need-more-3-people/wiki/Team-Chart#team-chart)
 
 ## > Reference
-  1. Reference
+  1. [Reference](https://github.com/Need-more-3-people/Need-more-3-people/wiki/Reference#reference)
