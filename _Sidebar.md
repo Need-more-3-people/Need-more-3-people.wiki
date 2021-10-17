@@ -5,11 +5,10 @@
   2. [Additional Background Research](https://github.com/Need-more-3-people/Need-more-3-people/wiki/Background-Research#2-additional-background-research)
 
 ## User Research
-  1. [Interview and Results](https://github.com/Need-more-3-people/Need-more-3-people/wiki/User-Research#1-interview-and-results)
-  2. [Questionnaire and Results](https://github.com/Need-more-3-people/Need-more-3-people/wiki/User-Research#2-questionnaire-and-results)
-  3. [Observation and Results](https://github.com/Need-more-3-people/Need-more-3-people/wiki/User-Research#3-observation-and-results)
-  4. [User Scenarios](https://github.com/Need-more-3-people/Need-more-3-people/wiki/User-Research#4-user-scenarios)
-  5. [User Personas](https://github.com/Need-more-3-people/Need-more-3-people/wiki/User-Research#5-user-personas)
+  1. [Questionnaire and Results](https://github.com/Need-more-3-people/Need-more-3-people/wiki/User-Research#2-questionnaire-and-results)
+  2. [Observation and Results](https://github.com/Need-more-3-people/Need-more-3-people/wiki/User-Research#3-observation-and-results)
+  3. [User Scenarios](https://github.com/Need-more-3-people/Need-more-3-people/wiki/User-Research#4-user-scenarios)
+  4. [User Personas](https://github.com/Need-more-3-people/Need-more-3-people/wiki/User-Research#5-user-personas)
 
 ## Proposal
   1. [Proposal](https://github.com/Need-more-3-people/Need-more-3-people/wiki/Proposal#proposal)
