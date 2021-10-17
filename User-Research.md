@@ -122,7 +122,16 @@ When we started to observe, this classmate had already started studying here, an
 
 After returning to his seat, he used the computer for document editing, which seemed very focused. After 9:15, he sat in the seat and started to sleep; as in the picture, he should be exhausted by this time. He woke up at about 10:00, packed his bags and left his seat.
 
+Analysis:
+
+Through observing students in the library for a period of time, we found that there are sedentary problems in their study habits. They usually focus on learning and forget that they have been sitting for a long time. Long-term sitting states will cause them physical discomfort.
+
 ## 3. User Scenarios
 
+Lily, 24 years old, is a graduate student in IT major at the University of Queensland. She goes to the school library to study every day. She thinks she can maintain higher efficiency in the library, so she spends a lot of time studying in the library every day. However, sitting and studying for a long time made her sore back. She always stayed focused for so long that she forgot to take a break. Whenever she realizes that she needs a break, she has been sitting for a long time, and her back feels uncomfortable. She hopes that there will be an application that reminds her to take a break.
+
+One day Lily came to the library and found new equipment installed on the table. This is a sedentary reminder panel. She used her student ID number to log in to the system and found that she could see the time she was sitting. In addition, she found that this page also shows the sedentary time of the surrounding students and can remind sedentary students with a poke that their chairs will vibrate. She likes this system.
 
 ## 4. User Personas
+
+![Persona](https://github.com/Need-more-3-people/Need-more-3-people/blob/main/Image%20for%20Testing%20and%20prototype/Persona.png)
