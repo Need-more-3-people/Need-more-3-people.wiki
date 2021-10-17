@@ -1,5 +1,7 @@
 ## 1. Low Fidelity Prototype
 
+In our low fidelity prototype, we combine physical interaction and interface interaction.
+
 
 ## 2. Evaluation 1
 
