@@ -1,3 +1,6 @@
+## > Introduction
+
+
 ## > Background Research
   1. [Initial Background Research](https://github.com/Need-more-3-people/Need-more-3-people/wiki/Background-Research#1-initial-background-research)
   2. [Additional Background Research](https://github.com/Need-more-3-people/Need-more-3-people/wiki/Background-Research#2-additional-background-research)
