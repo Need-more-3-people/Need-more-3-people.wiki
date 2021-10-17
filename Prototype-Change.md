@@ -2,6 +2,11 @@
 
 In our low fidelity prototype, we combine physical interaction and interface interaction.
 
+![Low Fidelity Prototype of our chair.](https://github.com/Need-more-3-people/Need-more-3-people/blob/main/Image%20for%20Testing%20and%20prototype/low%20chair.png)
+
+In terms of physical interaction, we will use Arduino as our pressure sensor. The Arduino will transmit the data to the web page and perform timing when the user sits down. After sitting for a long time, the user will be reminded by the Arduino in a vibrating way to let the user get up and walk around to reduce the harm caused by sitting for a long time.
+
+
 
 ## 2. Evaluation 1
 
