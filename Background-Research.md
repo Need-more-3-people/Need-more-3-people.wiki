@@ -1,4 +1,4 @@
-## 1. Initial Background Research
+# 1. Initial Background Research
 ## WEISEN LI's Literature Review
 ### Article 1
 
