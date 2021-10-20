@@ -112,8 +112,27 @@ A new page is added to the prototype, which mainly records the user's data infor
 
 ## 4. Evaluation 2
 
-
 ## 5. High Fidelity Prototype
 
+In our final product, we made our project web page using HTML CSS JavaScript programming language. We made Log in the interface, the main interface and the personal profile interface, respectively.
+
+![Login page](https://github.com/Need-more-3-people/Need-more-3-people/blob/main/Image%20for%20Testing%20and%20prototype/Log%20in.png)
+
+First, we will introduce the login interface. This is a very simple interface. Users only need to enter their Blackboard account password, and then they can enter the home page of our UP and Walk. We used a background of the earth and stars. From the colour, we chose green. Because green sometimes represents health, and the purpose of our project is to hope that students studying in school can have healthier study habits.
+
+![Home page](https://github.com/Need-more-3-people/Need-more-3-people/blob/main/Image%20for%20Testing%20and%20prototype/Home%20page.png)
+
+Then comes the home page. We have basically completed the functions proposed by our medium-Fidelity Prototype through HTML JavaScript programming language.
+>1. In the upper left corner, we hope that the user can click on the avatar to enter the personal homepage. (The functions of the personal homepage will be described in detail below.)
+>2. There is a timer under the personal portrait to time how long the user has been sitting. When they log in to our home page, this timer starts counting. And sync to her or his personal homepage.
+>3. Under the timer, we set three buttons, namely, Pause, Exit and Don't touch me. The pause button is easy to understand. When people go out to the toilet or are prompted by the system to exercise, they can click the pause button to pause the timer.
+Exit is the key to exit the system. When they leave their seats to finish their studies, the users can choose to quit the system and leave.
+The function of pressing the button of Don't touch me is that when people are rushing to do their homework, they don't want to disturb them, but these people still want to remind others when they are slightly relaxed and sit for exercise. Furthermore, when the user presses the button of Don't touch me, the button of their Poke Poke will be greyed out and cannot interact.
+>4. "People around you" is our main social function. This map will show the surrounding users who are using this system. If you don't think you poke him hard enough, you can directly "kindly remind" them.
+>5. Under the home page, the most important function is "Poke Poke". When users see other people sitting for too long, they can remind them to make their chairs vibrate.
+
+![Personal Profile](https://github.com/Need-more-3-people/Need-more-3-people/blob/main/Image%20for%20Testing%20and%20prototype/Profile%20website.png)
+
+Finally, we designed a personal homepage interface. In this interface, users can see their historical time records and departure records. At the same time, in the histogram below, we designed the mouse suspension display function. When the user places the mouse on the column data, the webpage will show how much time they sat on the day.
 
 ## 6. Evaluation 3
