@@ -10,9 +10,85 @@ In terms of physical interaction, we will use Arduino as our pressure sensor. Th
 
 ![Function of home page](https://github.com/Need-more-3-people/Need-more-3-people/blob/main/Image%20for%20Testing%20and%20prototype/explain%20of%20our%20home%20page's%20function.png)
 
+In the interface, after the user sits in the chair, the time starts to count and is displayed on the left side of the page. The lower-left corner of the page -people around you, as one of the functions, can display the people sitting around the user. When people around the user sit down, their sedentary time will be displayed on the right side of the page. For a user who has been sitting for a long time, the surrounding users can click the poke poke icon to remind him of friendship. After the surrounding users click, the prompt notification will be displayed on the user's avatar. When the Arduino detects that the user is up, the time will stop counting. When the time stops counting, people around cannot click the poke poke function.
+
 ## 2. Evaluation 1
 
-In the interface, after the user sits in the chair, the time starts to count and is displayed on the left side of the page. The lower-left corner of the page -people around you, as one of the functions, can display the people sitting around the user. When people around the user sit down, their sedentary time will be displayed on the right side of the page. For a user who has been sitting for a long time, the surrounding users can click the poke poke icon to remind him of friendship. After the surrounding users click, the prompt notification will be displayed on the user's avatar. When the Arduino detects that the user is up, the time will stop counting. When the time stops counting, people around cannot click the poke poke function.
+### 2.1 Purpose
+
+After completing the low-fidelity prototype, we performed the first evaluation. The purpose of this test is to understand whether the functions covered by the low-fidelity prototype meet the basic needs of users. And through the interview questions to understand more users' expectations and suggestions for improvement, and to lay the foundation for the follow-up medium-fidelity prototype.
+
+> Test method: think aloud and interview
+> Interviewees: 3 people
+ 
+### Task:
+> 1. sitting in a chair
+> 2. Observe your sedentary time
+> 3. Check people around
+> 4. Check the sedentary time of people around you
+> 5. Remind those around you to get up and walk around
+
+### evaluation:
+> Task
+> 1. sitting in a chair
+> User 1: None
+> User 2: None
+> User 3: None
+
+### 2.2 Observe your sedentary time
+>User 1: What should I do if I don't want him to count this time?
+>User 2: None
+>User 3: Will this time be restarted in the future?
+
+### 2.3 Check people around
+>User 1: None
+>User 2: None
+>User 3: None
+
+### 2.4 Check the sedentary time of people around you
+>User 1: None
+>User 2: You can arrange this time from largest to smallest. I think someone has just sat down for 10 minutes. There is no need to remind him to get up.
+>User 3: It is better to have a filter to filter the time and put the longest sitting time on the top. This way people can keep reminding those who have been sitting for the longest time.
+
+### 2.5 Remind those around you to get up and walk around
+>User 1: It's good to have interaction
+>User 2: This time filter can be changed
+>User 3: Fewer functions
+
+### Interview Question:
+>1. Regarding whether our low-fidelity models meet your basic needs for prototypes
+>2. How do you feel about the prototype? Do you think it will help you?
+>3. Are there any other suggestions for improvement?
+
+#### User1:
+>The basic requirements have been met, but I have some questions on the physical equipment side. How do you detect people sitting down?
+If someone is sitting incorrectly, for example, if I sit halfway in a chair, what should I do if your Arduino can't detect it?
+
+#### User2:
+>Isn’t it weird that you have avatars but no login?
+>What should I do if I don’t want others to poke me?
+>I think there is a basic page, but it can be more complete, such as creating more pages and adding more functions.
+
+#### User3:
+>The basic functions are enough, but this website is quite ordinary, to be honest, and the basic functions are covered but not interesting. Many apps now add some interesting parts, such as building a house or building a community, just to add fun to some persistent apps. You can also think about how to make users stick to it.
+
+### Reflection:
+>-Think about how to solve the problem of users with different sitting postures, and think about the problems that Arduino can't detect
+>-Add some more functions in the timing part
+>-Add login page
+>-Solve the situation where users don't want to be poke
+>-Consider and enhance the fun of the website
+
+### Improvement
+>-Increase the login interface to improve the overall effect of the page
+
+>-You can start the timing by logging in and start timing after the user logs in to the interface, avoiding Arduino's detection errors.
+
+>-Enhance the interest of the webpage, use the earth as an overall healthy environment, and use healthy and dry trees to record user habits.
+
+>-Add multiple button functions under the timer function, so that users can control the situations that they don't want to be poked.
+
+>-Do more functions, consider combining with login. Users who have their own accounts can consider creating historical time records and making a data statistics function.
 
 ## 3. Medium Fidelity Prototype
 
