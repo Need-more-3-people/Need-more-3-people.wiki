@@ -60,3 +60,24 @@ Under the influence of the huge market of commercial games, VR games not only sa
 
 
 # 2. Additional Background Research
+
+## Introduction of us Project
+
+During the daily study in the library, through observation, our group members found that every student kept a posture in the library seat for a long time because of studying hard. Moreover, when they are tired, they do not choose to go for a walk or do some simple exercises but choose to use computers to play games or rest at their desks. This method of rest cannot relax them, but it will make them more tired.
+By consulting the data, sitting for a long time will make people's back muscles or ligaments tense for a long time, which will easily cause back muscle strain. Moreover, when sedentary, people's energy consumption decreases and their weight increases, which easily leads to obesity, diabetes, and other high-risk diseases. Even sitting for a long time will affect people's spirit.
+At the same time, research shows that after sitting for one hour, do exercise for 15-20 minutes to circulate. Not only can people concentrate on their studies, but they can also keep an extremely healthy body.
+Therefore, we decided to set our research direction as to how to ensure students' physical and mental health through the cycle of short-term exercise when they study for a long time.
+
+The goal of this project is to solve the problem of sedentary students in librarians' time through some physical interactions.
+
+## Domain/Problem Space Investigation
+
+With the advancement of modern inventions, people's lifestyles have also changed. In the past, loggers had to go through the steps of felling and to move trees every day, thus consuming many calories. However, now most of the challenging work can be solved by modern technology, and workers only need to sit in front of the machine to operate it. Similarly, with the fidelity of video games, children spend more and more time on video games, resulting in sedentary situations (Akindutire, 2017). Sedentary behaviour is defined as activities with an intensity less than or equal to 1.5 METs or less than 1.5 times people's body weight per hour of calories consumed (Owen, 2010). In other words, when people are sitting in a sitting or lying position for a long time (Sui, 2018), or sitting and chatting in a cafe are all sedentary behaviours. Exercise less than three times a week, long-term sedentary, and work that does not require physical effort are sedentary (US department of health and services, 1996). The long-term lack of exercise caused by prolonged sitting will affect the ability of the human body to function. At the same time, it will also cause the incidence of chronic diseases, such as coronary heart disease, obesity, high blood pressure, etc., and more serious ones will cause certain cancers or Shorten life span (kankanala, 2011). The poor sedentary lifestyle is reflected in people's physical health and poses a certain threat to people's spiritual realm. Mental and emotional problems are manifested in having worse self-esteem and more significant anxiety. To maintain a healthy body, one must insist on regular exercise and maintain the body's health through appropriate activities (Akindutire, 2017).
+
+Regarding the problem of standardizing sedentary behaviour, college students often become a group that is easily overlooked. Students must complete class and academic tasks, which means that sedentary problems are more common among college students. Research shows that college students spend an average of 11.65 hours per day in a sedentary state, of which 6.18 hours are engaged in school-related sedentary behaviour (Prapavessis, 2015). However, college students have a fixed academic schedule, and quite a few can freely allocate their time. However, especially before graduation or deadline, the intensity of students' use of computers at school will increase, and their participation in exercise will decrease (Buckworth, 2004).
+
+Studies have shown that regardless of age, everyone needs to take some exercise after being sedentary to help keep healthy. WHO put forward the following viewpoints in their research.
+
+![Harm of Sedentary](https://github.com/Need-more-3-people/Need-more-3-people/blob/main/Image%20for%20Testing%20and%20prototype/harm%20for%20sedentary.png)
+
+Image from: https://apps.who.int/iris/handle/10665/311663
