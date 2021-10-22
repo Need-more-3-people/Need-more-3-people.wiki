@@ -112,6 +112,34 @@ A new page is added to the prototype, which mainly records the user's data infor
 
 ## 4. Evaluation 2
 
+### We use Think Aloud method when we test Students who was studying in UQ Central Library
+	
+> 1. Use student number to log in to the system.
+> User: no problem.
+> 2. Find the timer on the website.
+> User: it's quite clear.
+> 3. Pause your sitting position often.
+> User: no problem. If I don't want the time to show so long, should I just pause all the time?
+> 4. Check the number of users within 15m around.
+> User: The people around me are displayed as circles. I think they can be changed into buildings. If there is a table next to me, the people around me will display the user's avatar on the table next to me.
+> 5. Use the poke poke function to remind sedentary students.
+> User: Does he have to re-record the time after he gets up and walks around? For example, when he just came back from exercise and sat down, he had to be poke because of his long total time. Maybe we should consider the update time or something.
+> 6. Click on your avatar to enter the data page.
+> User: no problem.
+> 7. Check your daily sitting position often.
+> User: Is this sitting time only recorded at school? If I can't record it when I go home, then the result of this statistic is not reliable.
+> 8. Assume that you have been sedentary for 2 hours and received reminders from the system/classmates.
+> User: If you want to accept reminders from others, do you want to make a prompt window, and then click Accept or something? Visualize the information.
+> 9. Return to the main page.
+> User: no problem.
+
+### Reflection:
+> 1. The total sedentary time will continue to be recorded on the profile page, and the main page will be cleared after the user finishes exercising.
+> 2. Reconsider the interface design of people around you.
+> 3. Visualize the prompt information: when the user clicks on the prompt, a small window will be displayed to tell whether the user accepts or refuses.
+> 4. Rethink special circumstances, such as students who refuse to use the system, or students who don't want to spend too much time and keep clicking pause.
+
+
 ## 5. High Fidelity Prototype
 
 In our final product, we made our project web page using HTML CSS JavaScript programming language. We made Log in the interface, the main interface and the personal profile interface, respectively.
