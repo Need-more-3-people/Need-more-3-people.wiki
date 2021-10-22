@@ -163,4 +163,36 @@ The function of pressing the button of Don't touch me is that when people are ru
 
 Finally, we designed a personal homepage interface. In this interface, users can see their historical time records and departure records. At the same time, in the histogram below, we designed the mouse suspension display function. When the user places the mouse on the column data, the webpage will show how much time they sat on the day.
 
+For the hardware part, we made a simple display device with Lily Pad and pressure sensor. The pressure sensor is mainly used to detect whether the student is sitting in the seat. When the Value in the pressure sensor exceeds 500, a red light will light up on the Lily Pad, which indicates that the student has already sat in the seat and is ready to start studying.
+
+![Hardware with pressure sensor](https://github.com/Need-more-3-people/Need-more-3-people/blob/main/Image%20for%20Testing%20and%20prototype/Hardware%202.png)
+
 ## 6. Evaluation 3
+
+> P1: He can log in quickly with his student account and password. And he thinks the timer on the website is very conspicuous. But for pause, push button, and Don't touch me, the user hopes to do a little more, which will reduce false touches and mistakes. In the function of viewing the surrounding users, they can also find out quickly and try to click on the wafer on the "map". However, due to the heavy and complicated workload, we did not realize this function. Users will also find the Poke poke function very quickly and remind others for a long time.
+> When they enter the personal homepage, they can quickly find their historical sedentary records and their daily study time.
+
+>P2:
+> 1. Use student ID to log in to the system
+> User: can log in normally, hope to provide a way to log in with student card swiping card.
+> 2. Discover the timer in the website
+> User: I found it easily.
+> 3. Pause your sitting time
+> User: It can be applied, but I hope to automatically restart the timing when I return to my seat. Because it is easy to turn on the timer.
+> 4. Check the number of users within 15 meters
+> User: It's easy to apply, I like this design. It might be more interesting if the origin is replaced by the planet of each user.
+> 5. Use the poke poke function to remind sedentary students
+> User: If many students click poke poke to remind me, will my seat shake? Is the number of clicks online?
+> 6. Click on your avatar to enter the data page
+> User: Applicable
+> 7. Check your daily sitting posture
+> User: I think it’s better if there is a daily sports market in the statistics. Or consider sharing data with the health app in the user's mobile phone.
+> 8. Assuming that you have been sitting for 2 hours, accept reminders from the system/classmates
+> User: Applicable
+> 9. Return to the main page
+> User: Applicable
+
+### Conclusion: 
+> In the final exhibition, we also received many valuable suggestions. First of all, in the future, our system can add student card login, so that users do not need to use web pages to log in, which will be more convenient for them to use.
+> Furthermore, we will change the interface about our function bottoms, such as pause, exit, don't touch me. Make them more eye-catching, either by changing their colours or by making their areas bigger.
+> Most importantly, we will continue to design how to use it for some disabled people. At the beginning, we paid attention to how to increase functions and how to realize social functions, while ignoring how to make disabled people join our system. They also need healthy living habits.
